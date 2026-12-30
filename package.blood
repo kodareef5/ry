@@ -1,0 +1,11 @@
+/// Ry, a minimal coding agent in one Blood file.
+Package {
+    name: "ry"
+    version: "0.4.0"
+    entry: "ry.main"
+    /// Blood promises no compatibility before 1.0, so stay with the compiler this was tested with.
+    toolchain: "0.0.28"
+    /// Ry declares no C functions of its own. Std's libc service reads the owner of a directory,
+    /// and waits for a key for a limited time.
+    ffi: Ffi {}
+}
